@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM Manipulation & jQuery Demo</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+  <div class="container">
+    <h1 id="mainTitle">🌐 DOM Manipulation Demo</h1>
+
+    <p class="info">This paragraph will have its text and color changed using JavaScript.</p>
+    <p class="info">DOM is powerful for dynamic web pages!</p>
+
+    <!-- Image Section -->
+    <div class="image-section">
+      <img id="myImage" src="https://via.placeholder.com/200" alt="Placeholder Image">
+      <br>
+      <button id="changeImageBtn">Change Image</button>
+    </div>
+
+    <!-- Node Manipulation -->
+    <div id="nodeContainer">
+      <h2>Node Manipulation Area</h2>
+      <button id="addNodeBtn">Add Text Node</button>
+      <button id="deleteNodeBtn">Delete Last Node</button>
+    </div>
+
+    <!-- Form Section for jQuery demo -->
+    <form id="myForm" class="mt-4">
+      <h2>Form Demo (jQuery)</h2>
+      <label for="username">Username:</label>
+      <input type="text" id="username" placeholder="Enter your name">
+      <button id="showFormDataBtn" type="button">Show Form Data</button>
+    </form>
+
+    <!-- jQuery Button -->
+    <button id="jqueryBtn">Click Me (jQuery)</button>
+  </div>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+</body>
+</html>
